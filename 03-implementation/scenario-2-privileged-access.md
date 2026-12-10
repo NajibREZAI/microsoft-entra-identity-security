@@ -245,3 +245,34 @@ Group creation and validation in progress.
 
 Actual results will be recorded after verification
 of group properties, membership and audit evidence.
+
+
+### Implementation Evidence
+
+#### Privileged Group Configuration
+
+![PIM Group Configuration](../screenshots-sanitised/s2-03a-pim-group-configuration.png)
+
+#### Privileged Group Overview
+
+![PIM Group Overview](../screenshots-sanitised/s2-03b-pim-group-overview.png)
+
+#### Sarah Fernando Group Membership
+
+![Sarah Membership](../screenshots-sanitised/s2-03c-pim-group-membership.png)
+
+#### Project Phoenix Owners
+
+![Owners Group](../screenshots-sanitised/s2-03d-phoenix-owners-group.png)
+
+#### Project Phoenix Members
+
+![Members Group](../screenshots-sanitised/s2-03e-phoenix-members-group.png)
+
+#### Project Phoenix Visitors
+
+![Visitors Group](../screenshots-sanitised/s2-03f-phoenix-visitors-group.png)
+
+#### OneDrive Support
+
+![OneDrive Support](../screenshots-sanitised/s2-03g-onedrive-support-group.png)

@@ -56,3 +56,38 @@ will be tested in subsequent phases.
 #### Sign-in Audit Evidence
 
 ![Sign-in Log](../screenshots-sanitised/s2-02i-sarah-signin-log.png)
+
+
+---
+
+## Phase 3 — Security Group Validation
+
+### Objective
+
+Verify that privileged and resource security
+groups are correctly configured before assigning
+administrative roles and SharePoint permissions.
+
+### Validation Matrix
+
+| Test | Expected Result | Actual Result |
+|---|---|---|
+| PIM group creation | Successful | Pending |
+| PIM group role assignable | Yes | Pending |
+| Sarah group membership | Present | Pending |
+| PIM group active admin roles | None | Pending |
+| Owners group creation | Successful | Pending |
+| Members group creation | Successful | Pending |
+| Visitors group creation | Successful | Pending |
+| OneDrive group creation | Successful | Pending |
+| Resource groups role assignable | No | Pending |
+| Group creation audit events | Available | Pending |
+| Membership audit event | Available | Pending |
+
+### Security Conclusion
+
+Privileged access and resource access are
+designed as separate security boundaries.
+
+Effective administrative and resource access
+must be validated in subsequent phases.

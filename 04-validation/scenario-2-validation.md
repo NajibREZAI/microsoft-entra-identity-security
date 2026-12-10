@@ -37,3 +37,22 @@ that MFA enforcement has been implemented.
 PIM activation, administrative access,
 role expiry and denied administrative actions
 will be tested in subsequent phases.
+
+
+### Validation Evidence
+
+#### Administrative Role Verification
+
+![No Administrative Roles](../screenshots-sanitised/s2-02f-sarah-no-admin-roles.png)
+
+#### First Sign-in
+
+![First Sign-in](../screenshots-sanitised/s2-02g-sarah-first-signin.png)
+
+#### Authentication Method Registration
+
+![MFA Registration](../screenshots-sanitised/s2-02h-sarah-mfa-registration.png)
+
+#### Sign-in Audit Evidence
+
+![Sign-in Log](../screenshots-sanitised/s2-02i-sarah-signin-log.png)

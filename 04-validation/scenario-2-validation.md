@@ -106,6 +106,4 @@ must be validated in subsequent phases.
 
 ![Group Creation Audit](../screenshots-sanitised/s2-03j-group-creation-audit.png)
 
-#### Membership Audit Evidence
 
-![Membership Audit](../screenshots-sanitised/s2-03k-group-membership-audit.png)

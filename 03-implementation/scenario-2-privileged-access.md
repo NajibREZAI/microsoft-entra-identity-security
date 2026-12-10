@@ -142,3 +142,26 @@ Implementation and validation in progress.
 
 Successful configuration and effective access
 must be confirmed using sanitised evidence.
+
+
+### Implementation Evidence
+
+#### User Creation Configuration
+
+![Sarah User Basics](../screenshots-sanitised/s2-02a-sarah-user-basics.png)
+
+#### Employment and Identity Attributes
+
+![Sarah User Properties](../screenshots-sanitised/s2-02b-sarah-user-properties.png)
+
+#### Initial Privilege Configuration
+
+![Initial Assignments](../screenshots-sanitised/s2-02c-sarah-no-initial-assignments.png)
+
+#### Successfully Provisioned Identity
+
+![Sarah User Overview](../screenshots-sanitised/s2-02d-sarah-user-created.png)
+
+#### Microsoft 365 Licence Assignment
+
+![E5 Licence Assignment](../screenshots-sanitised/s2-02e-sarah-e5-license-assignment.png)

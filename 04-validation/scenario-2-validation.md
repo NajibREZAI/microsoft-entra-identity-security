@@ -91,3 +91,21 @@ designed as separate security boundaries.
 
 Effective administrative and resource access
 must be validated in subsequent phases.
+
+### Validation Evidence
+
+#### Security Groups Overview
+
+![Security Groups](../screenshots-sanitised/s2-03h-security-groups-overview.png)
+
+#### Administrative Privilege Verification
+
+![No Active Roles](../screenshots-sanitised/s2-03i-pim-group-no-active-roles.png)
+
+#### Group Creation Audit Evidence
+
+![Group Creation Audit](../screenshots-sanitised/s2-03j-group-creation-audit.png)
+
+#### Membership Audit Evidence
+
+![Membership Audit](../screenshots-sanitised/s2-03k-group-membership-audit.png)

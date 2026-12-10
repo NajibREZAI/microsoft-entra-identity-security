@@ -12,17 +12,17 @@ administrative privileges.
 
 | Test | Expected Result | Actual Result |
 |---|---|---|
-| User creation | Identity exists | Pending |
-| Account status | Enabled | Pending |
-| User type | Member | Pending |
-| Department | IT Operations | Pending |
-| Job title | Senior IT Support Engineer | Pending |
-| Usage location | Australia | Pending |
-| E5 licensing | Successfully assigned | Pending |
-| Administrative roles | None | Pending |
-| First sign-in | Successful | Pending |
-| MFA registration | Method registered | Pending |
-| Sign-in audit record | Available | Pending |
+| User creation | Identity exists | DONE |
+| Account status | Enabled | DONE |
+| User type | Member | DONE |
+| Department | IT Operations | DONE |
+| Job title | Senior IT Support Engineer | DONE |
+| Usage location | Australia | DONE |
+| E5 licensing | Successfully assigned | DONE |
+| Administrative roles | None | DONE |
+| First sign-in | Successful | DONE |
+| MFA registration | Method registered | DONE |
+| Sign-in audit record | Available | DONE |
 
 ### Security Conclusion
 
@@ -72,17 +72,17 @@ administrative roles and SharePoint permissions.
 
 | Test | Expected Result | Actual Result |
 |---|---|---|
-| PIM group creation | Successful | Pending |
-| PIM group role assignable | Yes | Pending |
-| Sarah group membership | Present | Pending |
-| PIM group active admin roles | None | Pending |
-| Owners group creation | Successful | Pending |
-| Members group creation | Successful | Pending |
-| Visitors group creation | Successful | Pending |
-| OneDrive group creation | Successful | Pending |
-| Resource groups role assignable | No | Pending |
-| Group creation audit events | Available | Pending |
-| Membership audit event | Available | Pending |
+| PIM group creation | Successful | DONE |
+| PIM group role assignable | Yes | DONE |
+| Sarah group membership | Present | DONE |
+| PIM group active admin roles | None | DONE |
+| Owners group creation | Successful | DONE |
+| Members group creation | Successful | DONE |
+| Visitors group creation | Successful | DONE |
+| OneDrive group creation | Successful | DONE |
+| Resource groups role assignable | No | DONE |
+| Group creation audit events | Available | DONE |
+| Membership audit event | Available | DONE |
 
 ### Security Conclusion
 

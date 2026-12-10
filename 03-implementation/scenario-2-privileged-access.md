@@ -165,3 +165,83 @@ must be confirmed using sanitised evidence.
 #### Microsoft 365 Licence Assignment
 
 ![E5 Licence Assignment](../screenshots-sanitised/s2-02e-sarah-e5-license-assignment.png)
+
+
+
+---
+
+## Phase 3 — Privileged and Resource Access Groups
+
+### Business Scenario
+
+Contoso Professional Services requires separation
+between privileged administrative access and
+ordinary Project Phoenix resource permissions.
+
+Security groups provide a centralised mechanism
+for managing access according to employee
+responsibilities.
+
+### Security Objectives
+
+- Implement group-based access management.
+- Separate administrative and resource permissions.
+- Prepare role-assignable groups for PIM.
+- Apply the principle of least privilege.
+- Support controlled OneDrive document recovery.
+- Maintain auditable group management activities.
+
+### Group Configuration
+
+| Security Group | Role Assignable | Membership |
+|---|---|---|
+| SG-PIM-SharePoint-Admins | Yes | Assigned |
+| SG-ProjectPhoenix-Owners | No | Assigned |
+| SG-ProjectPhoenix-Members | No | Assigned |
+| SG-ProjectPhoenix-Visitors | No | Assigned |
+| SG-OneDrive-Support | No | Assigned |
+
+### Implementation Procedure
+
+1. Access the Microsoft Entra Admin Center.
+2. Navigate to Groups > All groups.
+3. Create the role-assignable SharePoint admin group.
+4. Add Sarah Fernando as an authorised member.
+5. Leave administrative role assignments unconfigured.
+6. Create Project Phoenix resource access groups.
+7. Create the OneDrive Support security group.
+8. Verify group configurations and membership.
+9. Review group creation and membership audit logs.
+
+### Privileged Access Design
+
+SG-PIM-SharePoint-Admins is designed to receive
+an eligible SharePoint Administrator assignment
+through Microsoft Entra PIM in a subsequent phase.
+
+No permanently active administrative role is
+intended at this stage.
+
+### Resource Access Design
+
+Project Phoenix Owners, Members and Visitors
+groups will receive different SharePoint permission
+levels during the resource configuration phase.
+
+The OneDrive Support group identifies authorised
+support personnel but does not independently
+grant access to employee OneDrive data.
+
+### Security Rationale
+
+Separating administrative roles from resource
+permissions reduces excessive access and supports
+least privilege, separation of duties and
+centralised identity governance.
+
+### Implementation Status
+
+Group creation and validation in progress.
+
+Actual results will be recorded after verification
+of group properties, membership and audit evidence.

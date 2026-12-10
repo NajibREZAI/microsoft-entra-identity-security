@@ -59,3 +59,86 @@ Environment preparation in progress.
 
 No privileged roles have been assigned
 as part of this implementation.
+
+
+
+---
+
+## Phase 2 — Employee Identity Provisioning
+
+### Business Scenario
+
+Sarah Fernando joins Contoso Professional Services
+as a Senior IT Support Engineer within the IT
+Operations department.
+
+Her identity must initially operate with standard
+user permissions before introducing controlled
+privileged access through Microsoft Entra PIM.
+
+### Security Objectives
+
+- Establish a centrally managed employee identity.
+- Apply the principle of least privilege.
+- Provision appropriate Microsoft 365 licensing.
+- Prepare secure authentication methods.
+- Prevent permanent administrative privileges.
+- Establish an auditable identity baseline.
+
+### Identity Configuration
+
+| Attribute | Configuration |
+|---|---|
+| Display name | Sarah Fernando |
+| Username | sarah.fernando |
+| Department | IT Operations |
+| Job title | Senior IT Support Engineer |
+| Company | Contoso Professional Services |
+| Employee type | Employee |
+| Office location | Melbourne |
+| Usage location | Australia |
+| User type | Member |
+| Account status | Enabled |
+| Intended licence | Microsoft 365 E5 (no Teams) |
+| Initial administrative roles | None |
+
+### Implementation Procedure
+
+1. Access the Microsoft Entra Admin Center.
+2. Navigate to Users > All users.
+3. Create a new internal user identity.
+4. Configure identity and employment attributes.
+5. Leave initial administrative assignments empty.
+6. Review and create the identity.
+7. Assign Microsoft 365 E5 licensing.
+8. Verify the absence of administrative roles.
+9. Perform first sign-in and MFA registration.
+10. Review authentication and sign-in evidence.
+
+### Security Rationale
+
+Sarah is designed to operate as a standard user.
+
+Administrative privileges are intentionally
+excluded from the initial identity configuration.
+
+This establishes a least-privilege baseline
+before introducing Just-in-Time privileged
+access through Microsoft Entra PIM.
+
+### Security Controls Demonstrated
+
+- Identity and Access Management (IAM)
+- Employee identity provisioning
+- Principle of Least Privilege (PoLP)
+- Microsoft 365 licence management
+- Authentication method registration
+- Administrative privilege separation
+- Identity audit and sign-in monitoring
+
+### Implementation Status
+
+Implementation and validation in progress.
+
+Successful configuration and effective access
+must be confirmed using sanitised evidence.

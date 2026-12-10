@@ -47,3 +47,59 @@ phase of this architecture.
 PIM eligibility, activation requirements and
 temporary SharePoint administration are planned
 for subsequent implementation phases.
+
+
+---
+
+## Phase 3 — Group-Based Access Architecture
+
+### Access Control Model
+
+```mermaid
+flowchart TD
+    A[Microsoft Entra ID] --> B[Privileged Access]
+    A --> C[Resource Access]
+    A --> D[OneDrive Support]
+
+    B --> E[SG-PIM-SharePoint-Admins]
+    F[Sarah Fernando] --> E
+    E -. Future eligible assignment .-> G[SharePoint Administrator]
+
+    C --> H[SG-ProjectPhoenix-Owners]
+    C --> I[SG-ProjectPhoenix-Members]
+    C --> J[SG-ProjectPhoenix-Visitors]
+
+    H -. Planned .-> K[Full Control]
+    I -. Planned .-> L[Edit Access]
+    J -. Planned .-> M[Read Access]
+
+    D --> N[SG-OneDrive-Support]
+    N -. Approved recovery process .-> O[Controlled Document Recovery]
+```
+
+### Permission Design
+
+| Group | Intended Permission |
+|---|---|
+| SG-PIM-SharePoint-Admins | Eligible SharePoint Administrator |
+| SG-ProjectPhoenix-Owners | Full Control |
+| SG-ProjectPhoenix-Members | Edit |
+| SG-ProjectPhoenix-Visitors | Read |
+| SG-OneDrive-Support | Controlled support designation |
+
+### Design Principles
+
+- Separation of duties
+- Principle of least privilege
+- Group-based access management
+- Just-in-Time privileged access
+- Centralised identity governance
+- Administrative accountability
+
+### Control Boundary
+
+Group creation does not automatically assign
+administrative roles or SharePoint permissions.
+
+Effective access will be configured and tested
+during subsequent implementation phases.

@@ -204,3 +204,52 @@ changes following activation or deactivation.
 Manual deactivation testing does not independently
 validate automatic role expiry.
 
+### Validation Evidence
+
+#### Microsoft 365 Access Before Activation
+
+![Microsoft 365 Access Denied](../screenshots-sanitised/s2-05a-m365-access-before-activation.png)
+
+#### SharePoint Access Before Activation
+
+![SharePoint Access Denied](../screenshots-sanitised/s2-05a-sharepoint-access-before-activation.png)
+
+#### Eligible Administrative Role
+
+![Eligible Role](../screenshots-sanitised/s2-05b-sarah-eligible-role.png)
+
+#### PIM Activation Request
+
+![Activation Request](../screenshots-sanitised/s2-05c-pim-activation-request.png)
+
+#### MFA Verification
+
+![MFA Verification](../screenshots-sanitised/s2-05d-pim-mfa-verification.png)
+
+#### Temporary Active Administrative Role
+
+![Active Role](../screenshots-sanitised/s2-05e-pim-active-sharepoint-role.png)
+
+#### SharePoint Administrative Access
+
+![SharePoint Access Granted](../screenshots-sanitised/s2-05f-sharepoint-access-during-activation.png)
+
+#### Least Privilege Verification
+
+![Unrelated Access Denied](../screenshots-sanitised/s2-05g-unrelated-admin-access-denied.png)
+
+#### Administrative Role Deactivation
+
+![Role Deactivated](../screenshots-sanitised/s2-05h-pim-role-deactivated.png)
+
+#### Post-Deactivation Access Restriction
+
+![Access Removed](../screenshots-sanitised/s2-05i-sharepoint-access-after-deactivation.png)
+
+#### PIM Activation Audit History
+
+![Activation Audit](../screenshots-sanitised/s2-05j-pim-activation-audit-history.png)
+
+#### PIM Deactivation Audit History
+
+![Deactivation Audit](../screenshots-sanitised/s2-05k-pim-deactivation-audit-history.png)

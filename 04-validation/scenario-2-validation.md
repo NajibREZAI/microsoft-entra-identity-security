@@ -151,3 +151,56 @@ These controls will be tested in Phase 5.
 
 ![Active Assignment Check](../screenshots-sanitised/s2-04h-pim-active-role-verification.png)
 
+---
+
+## Phase 5 — Privileged Access Validation
+
+### Objective
+
+Verify effective administrative access before,
+during and after Microsoft Entra PIM activation.
+
+### Validation Matrix
+
+| Security Test | Expected | Actual |
+|---|---|---|
+| Microsoft 365 admin access before activation | Denied | PASS - Denied |
+| SharePoint admin access before activation | Denied | Pending |
+| Eligible SharePoint role | Visible | Pending |
+| Activation justification | Required | Pending |
+| MFA requirement | Satisfied | Pending |
+| PIM activation | Successful | Pending |
+| Active SharePoint role | Present | Pending |
+| SharePoint access during activation | Allowed | Pending |
+| Unrelated administrative access | Denied | Pending |
+| Manual role deactivation | Successful | Pending |
+| SharePoint access after deactivation | Denied | Pending |
+| Activation audit event | Available | Pending |
+| Deactivation audit event | Available | Pending |
+| Automatic role expiry | Privilege removed | Not tested |
+
+### Initial Security Observation
+
+Sarah successfully authenticated to Microsoft 365
+but was denied access to the administrative portal.
+
+This demonstrates the distinction between
+authentication and authorisation.
+
+### Security Conclusion
+
+The intended PIM configuration provides controlled
+administrative access without unnecessary
+permanently active privileges.
+
+The final security outcome remains subject to
+completion of effective-access testing.
+
+### Control Limitations
+
+Application permission caching may delay access
+changes following activation or deactivation.
+
+Manual deactivation testing does not independently
+validate automatic role expiry.
+

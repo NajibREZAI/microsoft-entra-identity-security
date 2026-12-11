@@ -276,3 +276,83 @@ of group properties, membership and audit evidence.
 #### OneDrive Support
 
 ![OneDrive Support](../screenshots-sanitised/s2-03g-onedrive-support-group.png)
+
+
+
+---
+
+## Phase 4 — Privileged Identity Management (PIM)
+
+### Business Requirement
+
+Sarah Fernando requires temporary SharePoint
+administrative access to perform authorised
+IT support activities without maintaining
+permanent administrative privileges.
+
+### Security Objectives
+
+- Eliminate unnecessary standing privileges.
+- Implement Just-in-Time administrative access.
+- Require multifactor authentication.
+- Enforce activation justification.
+- Limit privileged activation duration.
+- Maintain administrative accountability.
+
+### PIM Configuration
+
+| Parameter | Target Configuration |
+|---|---|
+| Administrative role | SharePoint Administrator |
+| Assigned group | SG-PIM-SharePoint-Admins |
+| Test identity | Sarah Fernando |
+| Assignment type | Eligible |
+| Maximum activation duration | 2 hours |
+| Eligible assignment duration | 30 days |
+| MFA on activation | Required |
+| Justification | Required |
+| Ticket information | Not required |
+| Approval | Optional for lab |
+| Notifications | Enabled |
+| Permanent active assignment | Not permitted |
+
+### Implementation Procedure
+
+1. Verify the role-assignable security group.
+2. Confirm Sarah Fernando's membership.
+3. Access Microsoft Entra PIM.
+4. Select SharePoint Administrator.
+5. Configure activation requirements.
+6. Configure assignment duration.
+7. Review notification settings.
+8. Assign the role to the group as Eligible.
+9. Verify eligible and active assignments.
+
+### Security Rationale
+
+Privileged Identity Management reduces standing
+administrative access through controlled,
+time-limited privilege elevation.
+
+Group-based role eligibility centralises
+administrative access management and supports
+the principle of least privilege.
+
+### Security Controls Demonstrated
+
+- Privileged Access Management (PAM)
+- Privileged Identity Management (PIM)
+- Just-in-Time (JIT) access
+- Role-Based Access Control (RBAC)
+- Multifactor authentication (MFA)
+- Least privilege
+- Time-bound privilege management
+
+### Implementation Status
+
+Configuration and eligible assignment
+verification in progress.
+
+Effective privileged access, activation
+requirements and privilege expiry will be
+validated during Phase 5.

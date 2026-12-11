@@ -141,3 +141,13 @@ is configured as eligible and time-limited.
 
 These controls will be tested in Phase 5.
 
+### Validation Evidence
+
+#### Eligible Role Verification
+
+![Eligible Role](../screenshots-sanitised/s2-04g-pim-eligible-role-verified.png)
+
+#### Active Role Verification
+
+![Active Assignment Check](../screenshots-sanitised/s2-04h-pim-active-role-verification.png)
+

@@ -356,3 +356,29 @@ verification in progress.
 Effective privileged access, activation
 requirements and privilege expiry will be
 validated during Phase 5.
+
+### Implementation Evidence
+
+#### Activation Requirements
+
+![PIM Activation](../screenshots-sanitised/s2-04a-pim-activation-settings.png)
+
+#### Assignment Settings
+
+![Assignment Settings](../screenshots-sanitised/s2-04b-pim-assignment-settings.png)
+
+#### Notification Settings
+
+![Notifications](../screenshots-sanitised/s2-04c-pim-notification-settings.png)
+
+#### Saved PIM Policy
+
+![Verified Policy](../screenshots-sanitised/s2-04d-pim-policy-verified.png)
+
+#### Group-Based Role Selection
+
+![Group Selection](../screenshots-sanitised/s2-04e-pim-role-group-selection.png)
+
+#### Eligible Role Configuration
+
+![Eligible Assignment](../screenshots-sanitised/s2-04f-pim-eligible-assignment.png)

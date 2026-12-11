@@ -107,3 +107,37 @@ must be validated in subsequent phases.
 ![Group Creation Audit](../screenshots-sanitised/s2-03j-group-creation-audit.png)
 
 
+---
+
+## Phase 4 — PIM Configuration Validation
+
+### Validation Objective
+
+Verify that privileged administrative access
+is configured as eligible and time-limited.
+
+### Validation Matrix
+
+| Security Control | Expected Result | Actual Result |
+|---|---|---|
+| PIM role configuration | Saved | Pending |
+| Role | SharePoint Administrator | Pending |
+| Maximum activation | 2 hours | Pending |
+| MFA requirement | Enabled | Pending |
+| Justification requirement | Enabled | Pending |
+| Notifications | Enabled | Pending |
+| Group eligibility | Eligible | Pending |
+| Permanent active privilege | None | Pending |
+
+### Outstanding Validation
+
+- Access before activation
+- MFA satisfaction during activation
+- Activation justification
+- Temporary administrative access
+- Denial of unrelated administrative actions
+- Privilege removal after deactivation
+- PIM activation and audit history
+
+These controls will be tested in Phase 5.
+

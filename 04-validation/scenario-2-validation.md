@@ -206,10 +206,6 @@ validate automatic role expiry.
 
 ### Validation Evidence
 
-#### Microsoft 365 Access Before Activation
-
-![Microsoft 365 Access Denied](../screenshots-sanitised/s2-05a-m365-access-before-activation.png)
-
 #### SharePoint Access Before Activation
 
 ![SharePoint Access Denied](../screenshots-sanitised/s2-05a-sharepoint-access-before-activation.png)

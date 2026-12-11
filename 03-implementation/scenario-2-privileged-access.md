@@ -382,3 +382,81 @@ validated during Phase 5.
 #### Eligible Role Configuration
 
 ![Eligible Assignment](../screenshots-sanitised/s2-04f-pim-eligible-assignment.png)
+
+
+---
+
+## Phase 5 — Privileged Access Lifecycle Testing
+
+### Business Requirement
+
+Contoso Professional Services requires verification
+that administrative privileges are granted only
+during authorised PIM activation.
+
+### Security Objective
+
+Validate the complete lifecycle of temporary
+SharePoint administrative access using Microsoft
+Entra Privileged Identity Management.
+
+### Test Environment
+
+| Parameter | Configuration |
+|---|---|
+| Test identity | Sarah Fernando |
+| Department | IT Operations |
+| Role | SharePoint Administrator |
+| Security group | SG-PIM-SharePoint-Admins |
+| Assignment type | Eligible |
+| Maximum activation duration | 2 hours |
+| Authentication control | MFA |
+| Activation justification | Required |
+
+### Implementation Procedure
+
+1. Establish a standard-user access baseline.
+2. Test Microsoft 365 administrative access.
+3. Test direct SharePoint administrative access.
+4. Review eligible PIM role assignments.
+5. Submit an authorised activation request.
+6. Satisfy authentication requirements.
+7. Verify temporary administrative privileges.
+8. Test SharePoint administrative functionality.
+9. Test unrelated privileged access restrictions.
+10. Manually deactivate the administrative role.
+11. Retest access after privilege removal.
+12. Investigate PIM audit history.
+
+### Activation Justification
+
+Temporary access required to create and configure
+the Project Phoenix SharePoint site and validate
+authorised administrative capabilities.
+
+### Security Controls Demonstrated
+
+- Privileged Identity Management (PIM)
+- Privileged Access Management (PAM)
+- Just-in-Time (JIT) access
+- Principle of Least Privilege (PoLP)
+- Multifactor authentication (MFA)
+- Role-Based Access Control (RBAC)
+- Privileged access lifecycle management
+- Administrative audit monitoring
+
+### Security Rationale
+
+Temporary administrative access reduces standing
+privileges and limits the period during which a
+compromised identity can perform privileged actions.
+
+Positive and negative access testing establishes
+whether the implemented controls operate as intended.
+
+### Implementation Status
+
+Security validation in progress.
+
+Actual results are recorded in the Scenario 2
+validation documentation.

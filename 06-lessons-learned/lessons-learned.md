@@ -1,4 +1,4 @@
-# 📚 Scenario 1 — Lessons Learned & Future Improvements
+#  Scenario 1 — Lessons Learned & Future Improvements
 
 ## 1. Executive Summary
 

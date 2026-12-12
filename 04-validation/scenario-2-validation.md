@@ -265,16 +265,16 @@ business ownership and external sharing restrictions.
 
 | Security Test | Expected Result | Actual Result |
 |---|---|---|
-| PIM activation | Successful | Pending |
-| Site provisioning | Successful | Pending |
-| Site name | Project Phoenix | Pending |
-| Site privacy | Private | Pending |
-| Business ownership | Approved Project Manager | Pending |
-| External sharing | Disabled | Pending |
-| Sharing configuration retained | Yes | Pending |
-| Sensitivity label | Internal or Confidential | Pending |
-| Sarah permanent site ownership | None | Pending |
-| PIM deactivation | Successful | Pending |
+| PIM activation | Successful | DONE |
+| Site provisioning | Successful | DONE |
+| Site name | Project Phoenix | DONE |
+| Site privacy | Private | DONE |
+| Business ownership | Approved Project Manager | DONE |
+| External sharing | Disabled | DONE |
+| Sharing configuration retained | Yes | DONE |
+| Sensitivity label | Internal or Confidential | DONE |
+| Sarah permanent site ownership | None | DONE |
+| PIM deactivation | Successful | DONE |
 
 ### Control Limitations
 

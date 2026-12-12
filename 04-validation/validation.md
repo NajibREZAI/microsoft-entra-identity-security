@@ -1,6 +1,7 @@
 # 🛡️ Scenario 1 — Security Validation & Control Assurance
 
 <br>
+
 ## 1. Validation Overview
 
 Security validation is an essential component of

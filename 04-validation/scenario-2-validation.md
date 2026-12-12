@@ -444,3 +444,54 @@ downloads or information redistribution.
 
 ![Executive Edit Denied](../screenshots-sanitised/s2-08j-executive-edit-denied.png)
 
+
+
+---
+
+## Phase 9 — OneDrive Recovery Security Validation
+
+### Objective
+
+Validate secure employee offboarding and
+controlled business document recovery.
+
+### Validation Matrix
+
+| Security Test | Expected Result | Actual Result |
+|---|---|---|
+| Former employee sign-in blocked | Yes | DONE |
+| Existing sessions revoked | Yes | DONE |
+| New sign-in attempt | Denied | DONE |
+| OneDrive documents preserved | Yes | DONE |
+| Manager access before delegation | Denied | Pending |
+| Sarah PIM activation | Successful | DONE |
+| Temporary OneDrive permission | Granted | Pending |
+| Manager access during recovery | Allowed | Pending |
+| Approved document copied | Successful | Pending |
+| Recovered document contents | Verified | DONE |
+| Temporary OneDrive permission removed | Yes | Pending |
+| Manager source access after removal | Denied | Pending |
+| Recovered document access | Allowed | Pending |
+| Sarah PIM deactivation | Successful | DONE |
+| Entra offboarding audit | Available | Pending |
+| PIM activation and deactivation audit | Available | Pending |
+| Purview permission and file audit | Available | Pending |
+
+### Security Conclusion
+
+The intended offboarding design prevents
+unauthorised employee authentication while
+preserving approved business information.
+
+Temporary administrative and resource-level
+permissions must be removed after recovery.
+
+### Validation Limitations
+
+Access changes may require propagation.
+
+Resource permission removal and PIM deactivation
+are separate administrative operations.
+
+Recovery of the current document contents does not
+independently demonstrate full backup preservation.

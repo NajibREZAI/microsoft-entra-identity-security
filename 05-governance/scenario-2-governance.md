@@ -46,3 +46,56 @@ All identities and business documents are fictional.
 
 The recovery request and approval are simulated
 for authorised cybersecurity training.
+
+
+# Scenario 2 — Identity Security Governance
+
+## Governance Objective
+
+Ensure privileged access is authorised, temporary,
+appropriately scoped and auditable.
+
+## Privileged Access Governance
+
+- Administrative roles should be eligible rather
+  than permanently active where appropriate.
+- Privileged activation requires MFA and justification.
+- Activation duration is limited to two hours ONLY but some organisation may enable it for 8 hours (For your information).
+- Approval should be required where business risk
+  warrants independent authorisation.
+- Administrative activities must be auditable.
+- Privileges should be removed when no longer needed.
+
+## Resource Access Governance
+
+- Project owners receive Full Control.
+- Project members receive Edit permissions.
+- Project visitors receive Read permissions.
+- Confidential documents require separate authorisation.
+- External sharing is restricted.
+- Group memberships should be periodically reviewed.
+
+## Conditional Access Governance
+
+- Deploy new policies in Report-only mode initially.
+- Review policy impact before enforcement.
+- Maintain secure emergency access accounts.
+- Prefer phishing-resistant MFA for administrators.
+- Monitor authentication and policy evaluation logs.
+
+## Production Recommendations
+
+| Control | Recommended Improvement |
+|---|---|
+| Privileged access | Independent activation approval |
+| Authentication | Phishing-resistant MFA |
+| Access governance | Periodic access reviews |
+| Device security | Intune compliance policies |
+| Monitoring | Microsoft Sentinel integration |
+| Data protection | Microsoft Purview DLP |
+| Employee lifecycle | Automated offboarding workflows |
+
+## Scope Limitations
+
+This project was conducted in an authorised
+learning environment using fictional identities (IMPORTANT: NONE of the identities are REAL in these DEMONSTRATION -- completed SCENARIOS by Najib).

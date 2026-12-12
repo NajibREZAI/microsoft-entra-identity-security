@@ -3,13 +3,13 @@
 <br>
 
 
-## 🛡️ Scenario-Based Cybersecurity Implementation Project
+## Scenario-Based Cybersecurity Implementation Project
 
 A hands-on, enterprise-style cybersecurity project demonstrating identity security, privileged access management, least-privilege access and security monitoring within Microsoft cloud environments.
 
-> 🚀 **Don't miss Scenario 2 — Advanced Privileged Identity & Access Management**, featuring Microsoft Entra PIM, Just-in-Time access, Conditional Access, SharePoint security and security audit investigations.
+> **Don't miss Scenario 2 — Advanced Privileged Identity & Access Management**, featuring Microsoft Entra PIM, Just-in-Time access, Conditional Access, SharePoint security and security audit investigations.
 
-### 📂 Explore the Scenarios
+### Explore the Scenarios
 
 | Scenario | Focus Area |
 |---|---|

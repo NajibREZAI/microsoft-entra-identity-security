@@ -495,3 +495,55 @@ are separate administrative operations.
 
 Recovery of the current document contents does not
 independently demonstrate full backup preservation.
+
+---
+
+## Phase 10 — Conditional Access Validation
+
+### Objective
+
+Verify administrative authentication policy
+scope, MFA requirements and effective access
+outcomes.
+
+### Validation Matrix
+
+| Security Test | Expected Result | Actual Result |
+|---|---|---|
+| Sarah MFA registration | Verified | DONE |
+| Existing policies reviewed | Yes | DONE |
+| Administrative group scope | Correct | DONE |
+| Emergency access exclusions | Configured | DONE |
+| Target resources | All resources | DONE |
+| MFA grant control | Configured | DONE |
+| Report-only policy | Created | DONE |
+| Sarah What If evaluation | Policy applies | DONE |
+| Standard user What If evaluation | Not applied | DONE |
+| Emergency access simulation | Not applied | DONE |
+| PIM activation | Successful | DONE |
+| Sarah sign-in event | Available | DONE |
+| Authentication details | Reviewed | DONE |
+| Report-only evaluation | Recorded | DONE |
+| Standard user policy evaluation | Not applied | DONE |
+| Policy enforcement | Enabled if safe | DONE |
+| Enforced MFA requirement | Satisfied | Pending |
+| PIM role deactivation | Successful | DONE |
+
+### Security Conclusion
+
+Conditional Access is designed to strengthen
+authentication for privileged identities.
+
+The final implementation outcome must reflect
+actual policy evaluation and enforcement evidence.
+
+### Validation Limitations
+
+Report-only results do not establish that the
+new authentication policy has been enforced.
+
+An existing MFA claim may satisfy the configured
+authentication requirement without a new prompt.
+
+Other tenant policies may also influence
+authentication and access decisions.

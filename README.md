@@ -28,7 +28,6 @@ A hands-on, enterprise-style cybersecurity project demonstrating identity securi
 
 <br>
 <br>
----
 
 ## 1. Project Overview
 

@@ -294,3 +294,17 @@ be required.
 - End-user external sharing enforcement
 
 These controls will be tested in subsequent phases.
+
+### Validation Evidence
+
+#### External Sharing Verification
+
+![Sharing Verified](../screenshots-sanitised/s2-06f-phoenix-external-sharing-verified.png)
+
+#### Site Ownership Verification
+
+![Site Ownership](../screenshots-sanitised/s2-06g-phoenix-site-ownership.png)
+
+#### Privileged Access Removal
+
+![PIM Deactivation](../screenshots-sanitised/s2-06i-pim-deactivated-after-provisioning.png)

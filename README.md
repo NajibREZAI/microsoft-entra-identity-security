@@ -1,5 +1,8 @@
 # Microsoft Entra ID | Identity & Access Security
 
+<br>
+<br>
+
 ## 🛡️ Scenario-Based Cybersecurity Implementation Project
 
 A hands-on, enterprise-style cybersecurity project demonstrating identity security, privileged access management, least-privilege access and security monitoring within Microsoft cloud environments.
@@ -13,6 +16,9 @@ A hands-on, enterprise-style cybersecurity project demonstrating identity securi
 | 👤 Scenario 1 | Identity Provisioning & Access Management |
 | 🔐 Scenario 2 | Privileged Identity & Access Security |
 
+<br>
+<br>
+
 **Technologies:** Microsoft Entra ID · Microsoft 365 · PIM · RBAC · MFA · Conditional Access · SharePoint Online · Microsoft Purview
 
 **Project:** New Employee Onboarding & Identity Security  
@@ -20,6 +26,8 @@ A hands-on, enterprise-style cybersecurity project demonstrating identity securi
 **Focus Areas:** Identity & Access Management (IAM), MFA, Conditional Access, RBAC, Least Privilege  
 **Status:** Successfully Completed!
 
+<br>
+<br>
 ---
 
 ## 1. Project Overview
@@ -293,7 +301,9 @@ Public documentation will exclude credentials, tenant identifiers, tokens, recov
 **Author:** Najib REZAI
 
 # **** END OF SCENARIO 1 ****
-
+<br>
+<br>
+<br>
 
 ---
 
@@ -406,3 +416,7 @@ IMPORTANT THERE IS No production environment access is claimed.
 **Author:** Najib REZAI
 
 # **** END OF SCENARIO 2 ****
+
+<br>
+<br>
+<br>

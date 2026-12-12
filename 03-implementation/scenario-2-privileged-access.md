@@ -682,3 +682,129 @@ Scenario 2 validation documentation.
 #### Access Validation Document
 
 ![Test Document](../screenshots-sanitised/s2-07i-phoenix-test-document.png)
+
+
+---
+
+## Phase 8 — Confidential Document Library Security
+
+### Business Scenario
+
+Contoso Professional Services requires protection
+of confidential executive information within the
+Project Phoenix SharePoint environment.
+
+Ordinary project employees require access to
+general project documents but must not receive
+access to confidential executive information.
+
+### Security Objectives
+
+- Implement granular resource-level access control.
+- Restrict confidential business information.
+- Break library-level permission inheritance.
+- Apply the principle of least privilege.
+- Maintain ordinary employee collaboration access.
+- Validate authorised and unauthorised access.
+
+### Security Configuration
+
+| Parameter | Target Configuration |
+|---|---|
+| SharePoint site | Project Phoenix |
+| Document library | Executive Confidential Documents |
+| Permission inheritance | Disabled |
+| Owners | Full Control |
+| SG-ProjectPhoenix-Executives | Read |
+| Project members | No access |
+| Project visitors | No access |
+| External users | No access |
+
+### Implementation Procedure
+
+1. Create an executive Entra security group.
+2. Assign an authorised executive test identity.
+3. Create a restricted SharePoint document library.
+4. Review inherited permissions.
+5. Stop permission inheritance.
+6. Remove ordinary member and visitor permissions.
+7. Grant the executive group Read access.
+8. Create a simulated confidential document.
+9. Perform positive and negative access testing.
+10. Review effective library permissions.
+
+### Security Rationale
+
+Unique library permissions provide granular
+authorisation independently of ordinary site
+membership.
+
+This reduces unnecessary access to sensitive
+information without disrupting authorised
+business collaboration.
+
+### Security Controls Demonstrated
+
+- Identity and Access Management (IAM)
+- Role-Based Access Control (RBAC)
+- Granular resource authorisation
+- Permission inheritance management
+- Principle of Least Privilege (PoLP)
+- Data access governance
+- Positive and negative security testing
+
+### Control Limitations
+
+Library permissions do not prevent authorised
+readers from downloading or redistributing
+information.
+
+Additional Microsoft Purview sensitivity labels,
+Data Loss Prevention and information protection
+controls may be required.
+
+Site collection administrators retain elevated
+administrative capabilities.
+
+### Implementation Status
+
+Implementation and validation in progress.
+
+Actual results are documented in the Scenario 2
+validation file.
+
+
+### Implementation Evidence
+
+#### Executive Security Group
+
+![Executive Group](../screenshots-sanitised/s2-08a-executive-group-overview.png)
+
+#### Executive Membership
+
+![Executive Membership](../screenshots-sanitised/s2-08b-executive-group-membership.png)
+
+#### Confidential Document Library
+
+![Confidential Library](../screenshots-sanitised/s2-08c-confidential-library-created.png)
+
+#### Original Inherited Permissions
+
+![Inherited Permissions](../screenshots-sanitised/s2-08d-library-inherited-permissions.png)
+
+#### Unique Permissions
+
+![Unique Permissions](../screenshots-sanitised/s2-08e-library-unique-permissions.png)
+
+#### Restricted Permissions
+
+![Restricted Permissions](../screenshots-sanitised/s2-08f-library-restricted-permissions.png)
+
+#### Final Executive Permissions
+
+![Final Permissions](../screenshots-sanitised/s2-08g-executive-library-final-permissions.png)
+
+#### Confidential Test Document
+
+![Test Document](../screenshots-sanitised/s2-08h-confidential-test-document.png)
+

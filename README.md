@@ -1,5 +1,8 @@
 # Microsoft Entra ID | Identity & Access Security
+
 <br>
+
+
 ## 🛡️ Scenario-Based Cybersecurity Implementation Project
 
 A hands-on, enterprise-style cybersecurity project demonstrating identity security, privileged access management, least-privilege access and security monitoring within Microsoft cloud environments.

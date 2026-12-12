@@ -279,7 +279,7 @@ Public documentation will exclude credentials, tenant identifiers, tokens, recov
 **Project Type:** Hands-on Identity Security Implementation  
 **Author:** Najib REZAI
 
-# END OF SCENARIO 2
+# **** END OF SCENARIO 1 ****
 
 
 ---
@@ -392,4 +392,4 @@ IMPORTANT THERE IS No production environment access is claimed.
 **Project Type:** Hands-on Identity Security Implementation  
 **Author:** Najib REZAI
 
-# END OF SCENARIO 2
+# **** END OF SCENARIO 2 ****

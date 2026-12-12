@@ -397,21 +397,21 @@ disrupting authorised project collaboration.
 
 | Security Test | Expected Result | Actual Result |
 |---|---|---|
-| Executive security group | Created | Pending |
-| Executive membership | Verified | Pending |
-| Confidential library | Created | Pending |
-| Permission inheritance | Disabled | Pending |
-| Owners permission | Full Control | Pending |
-| Executive permission | Read | Pending |
-| Executive document access | Allowed | Pending |
-| Executive document editing | Denied | Pending |
-| Member general document access | Allowed | Pending |
-| Member confidential library access | Denied | Pending |
-| Member direct confidential file access | Denied | Pending |
-| Visitor general document access | Allowed | Pending |
-| Visitor confidential access | Denied | Pending |
-| Unauthorised employee access | Denied | Pending |
-| Effective permission review | Correct | Pending |
+| Executive security group | Created | DONE |
+| Executive membership | Verified | DONE |
+| Confidential library | Created | DONE |
+| Permission inheritance | Disabled | DONE |
+| Owners permission | Full Control | DONE |
+| Executive permission | Read | DONE |
+| Executive document access | Allowed | DONE |
+| Executive document editing | Denied | DONE |
+| Member general document access | Allowed | DONE |
+| Member confidential library access | Denied | DONE |
+| Member direct confidential file access | Denied | DONE |
+| Visitor general document access | Allowed | DONE |
+| Visitor confidential access | Denied | DONE |
+| Unauthorised employee access | Denied | DONE |
+| Effective permission review | Correct | DONE |
 
 ### Security Conclusion
 

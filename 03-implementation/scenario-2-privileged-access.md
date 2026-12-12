@@ -567,3 +567,118 @@ and tested during Phase 7.
 #### Project Phoenix Homepage
 
 ![Site Homepage](../screenshots-sanitised/s2-06h-phoenix-site-homepage.png)
+
+
+---
+
+## Phase 7 — SharePoint Group-Based Access Control
+
+### Business Scenario
+
+Contoso Professional Services requires controlled
+access to Project Phoenix according to employee
+responsibilities and business requirements.
+
+Project managers require site management access,
+project employees require document editing access,
+and auditors require read-only access.
+
+Unauthorised employees must not receive access.
+
+### Security Objectives
+
+- Implement group-based resource authorisation.
+- Enforce the principle of least privilege.
+- Separate administrative and collaboration permissions.
+- Prevent unauthorised resource access.
+- Validate effective employee permissions.
+
+### Access Control Configuration
+
+| Security Group | SharePoint Permission |
+|---|---|
+| SG-ProjectPhoenix-Owners | Full Control |
+| SG-ProjectPhoenix-Members | Edit |
+| SG-ProjectPhoenix-Visitors | Read |
+
+### Test Identities
+
+| Identity | Business Role | Intended Access |
+|---|---|---|
+| Michael Anderson | Project Manager | Full Control |
+| James Wilson | Project Engineer | Edit |
+| Emily Parker | Internal Auditor | Read |
+| David Brown | Finance Officer | No access |
+
+### Implementation Procedure
+
+1. Identify authorised fictional test employees.
+2. Configure Entra security group membership.
+3. Access Project Phoenix site permissions.
+4. Map Entra security groups to SharePoint groups.
+5. Configure Full Control, Edit and Read access.
+6. Create a fictional access-validation document.
+7. Perform positive and negative access testing.
+8. Verify effective user permissions.
+
+### Security Controls Demonstrated
+
+- Identity and Access Management (IAM)
+- Role-Based Access Control (RBAC)
+- Principle of Least Privilege (PoLP)
+- Group-based authorisation
+- Resource-level access management
+- Separation of duties
+- Positive and negative security testing
+
+### Security Rationale
+
+Group-based resource permissions simplify access
+administration and support consistent employee
+onboarding and offboarding.
+
+Separating owner, member and visitor permissions
+reduces excessive access and unauthorised changes
+to business information.
+
+### Implementation Status
+
+Implementation and effective-access validation
+in progress.
+
+Actual security outcomes are recorded in the
+Scenario 2 validation documentation.
+
+### Implementation Evidence
+
+#### Test Identities
+
+![Test Identities](../screenshots-sanitised/s2-07a-phoenix-test-identities.png)
+
+#### Owners Group Membership
+
+![Owners Membership](../screenshots-sanitised/s2-07b-phoenix-owners-membership.png)
+
+#### Members Group Membership
+
+![Members Membership](../screenshots-sanitised/s2-07c-phoenix-members-membership.png)
+
+#### Visitors Group Membership
+
+![Visitors Membership](../screenshots-sanitised/s2-07d-phoenix-visitors-membership.png)
+
+#### Owner Permissions
+
+![Owner Permissions](../screenshots-sanitised/s2-07f-phoenix-owners-permission.png)
+
+#### Member Permissions
+
+![Member Permissions](../screenshots-sanitised/s2-07g-phoenix-members-permission.png)
+
+#### Visitor Permissions
+
+![Visitor Permissions](../screenshots-sanitised/s2-07h-phoenix-visitors-permission.png)
+
+#### Access Validation Document
+
+![Test Document](../screenshots-sanitised/s2-07i-phoenix-test-document.png)

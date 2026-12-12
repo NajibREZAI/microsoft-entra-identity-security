@@ -580,8 +580,6 @@ Security assessment: NO RECORDING YET FOUND YET
 
 ![Authentication Audit](../screenshots-sanitised/s2-11c-authentication-audit.png)
 
-![Conditional Access Audit](../screenshots-sanitised/s2-11d-conditional-access-audit.png)
-
 ![Group Membership Audit](../screenshots-sanitised/s2-11e-group-membership-audit.png)
 
 ![SharePoint Audit](../screenshots-sanitised/s2-11f-sharepoint-purview-audit.png)

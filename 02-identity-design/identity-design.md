@@ -1,11 +1,4 @@
-# 🛡️ Scenario 1 — Enterprise Identity and Access Architecture
-
-![Microsoft Entra ID](https://img.shields.io/badge/Microsoft-Entra_ID-0078D4?style=for-the-badge)
-![IAM](https://img.shields.io/badge/Security-IAM-2E8B57?style=for-the-badge)
-![RBAC](https://img.shields.io/badge/Access-RBAC-663399?style=for-the-badge)
-![Zero Trust](https://img.shields.io/badge/Architecture-Zero_Trust-202020?style=for-the-badge)
-
----
+# Scenario 1 — Enterprise Identity and Access Architecture
 
 ## 1. Architecture Overview
 

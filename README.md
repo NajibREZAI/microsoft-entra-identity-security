@@ -199,17 +199,17 @@ The following tests will be completed during implementation.
 
 | Security Control | Expected Result | Status |
 |---|---|---|
-| Employee account creation | Account successfully provisioned | Pending |
-| First sign-in | Password change completed | Pending |
-| MFA | Successful registration and challenge | Pending |
-| Conditional Access | Correct policy application | Pending |
-| Group-based licensing | Licence inherited through group | Pending |
-| Microsoft 365 access | Required applications available | Pending |
-| Teams / SharePoint | Collaboration access successful | Pending |
-| OneDrive | Internal sharing allowed | Pending |
-| Security dashboards | Read-only access successful | Pending |
-| Administrative permissions | Unauthorised changes denied | Pending |
-| Audit and sign-in logs | Relevant activities traceable | Pending |
+| Employee account creation | Account successfully provisioned | COMPLETED |
+| First sign-in | Password change completed | COMPLETED |
+| MFA | Successful registration and challenge | COMPLETED |
+| Conditional Access | Correct policy application | COMPLETED |
+| Group-based licensing | Licence inherited through group | COMPLETED |
+| Microsoft 365 access | Required applications available | COMPLETED |
+| Teams / SharePoint | Collaboration access successful | COMPLETED |
+| OneDrive | Internal sharing allowed | COMPLETED |
+| Security dashboards | Read-only access successful | COMPLETED |
+| Administrative permissions | Unauthorised changes denied | COMPLETED |
+| Audit and sign-in logs | Relevant activities traceable | COMPLETED |
 
 *Actual results and evidence references will be recorded after testing.*
 

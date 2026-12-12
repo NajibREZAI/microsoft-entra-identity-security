@@ -249,3 +249,48 @@ validate automatic role expiry.
 #### PIM Deactivation Audit History
 
 ![Deactivation Audit](../screenshots-sanitised/s2-05k-pim-deactivation-audit-history.png)
+
+
+---
+
+## Phase 6 — SharePoint Security Validation
+
+### Validation Objective
+
+Verify that Project Phoenix is configured as a
+private collaboration environment with controlled
+business ownership and external sharing restrictions.
+
+### Validation Matrix
+
+| Security Test | Expected Result | Actual Result |
+|---|---|---|
+| PIM activation | Successful | Pending |
+| Site provisioning | Successful | Pending |
+| Site name | Project Phoenix | Pending |
+| Site privacy | Private | Pending |
+| Business ownership | Approved Project Manager | Pending |
+| External sharing | Disabled | Pending |
+| Sharing configuration retained | Yes | Pending |
+| Sensitivity label | Internal or Confidential | Pending |
+| Sarah permanent site ownership | None | Pending |
+| PIM deactivation | Successful | Pending |
+
+### Control Limitations
+
+External sharing restrictions do not prevent
+authorised users from downloading information
+and distributing it through other channels.
+
+Additional Data Loss Prevention controls may
+be required.
+
+### Outstanding Validation
+
+- Group-based site permissions
+- Effective owner, member and visitor access
+- Unauthorised user access denial
+- Confidential document library restrictions
+- End-user external sharing enforcement
+
+These controls will be tested in subsequent phases.

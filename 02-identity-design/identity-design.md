@@ -487,6 +487,6 @@ explored separately in Scenario 2.
 ---
 
 > **Lab Disclaimer:** This architecture was developed
-> in an authorised cybersecurity learning environment
+> in an authorised cybersecurity learning environment for demonstration purposes
 > using fictional identities and simulated business
-> requirements. No production access is claimed.
+> requirements. No production access is claimed. 

@@ -460,3 +460,84 @@ Security validation in progress.
 
 Actual results are recorded in the Scenario 2
 validation documentation.
+
+
+---
+
+## Phase 6 — Project Phoenix SharePoint Provisioning
+
+### Business Scenario
+
+Contoso Professional Services requires a secure
+internal collaboration environment for Project
+Phoenix.
+
+Sarah Fernando requires temporary SharePoint
+administrative privileges to provision the site
+and implement appropriate security restrictions.
+
+### Security Objectives
+
+- Implement secure internal collaboration.
+- Separate business ownership from administration.
+- Restrict external sharing.
+- Apply Just-in-Time administrative access.
+- Prepare group-based resource permissions.
+- Reduce unnecessary standing privileges.
+
+### Site Configuration
+
+| Parameter | Target Configuration |
+|---|---|
+| Site name | Project Phoenix |
+| Site type | Team site |
+| Site URL | /sites/projectphoenix |
+| Privacy | Private |
+| Business owner | Approved Project Manager |
+| External sharing | Internal users only |
+| Administrative identity | Sarah Fernando |
+| Administrative access | Temporary via PIM |
+| Sensitivity label | Subject to availability |
+
+### Implementation Procedure
+
+1. Identify an authorised Project Manager.
+2. Activate SharePoint Administrator through PIM.
+3. Access the SharePoint Admin Center.
+4. Create the Project Phoenix team site.
+5. Configure private site visibility.
+6. Assign appropriate business ownership.
+7. Restrict external sharing at site level.
+8. Verify site configuration.
+9. Deactivate temporary administrative privileges.
+
+### Security Rationale
+
+Separating technical administration from business
+ownership reduces unnecessary privileges and
+supports separation of duties.
+
+Site-level external sharing restrictions reduce
+the risk of unauthorised disclosure through
+SharePoint collaboration features.
+
+Temporary administrative access limits standing
+privileges during resource provisioning.
+
+### Security Controls Demonstrated
+
+- Privileged Identity Management (PIM)
+- Just-in-Time (JIT) access
+- SharePoint Online administration
+- Separation of duties
+- Data access governance
+- External sharing restrictions
+- Principle of least privilege
+- Defence in depth
+
+### Implementation Status
+
+Implementation and validation in progress.
+
+Effective group-based access will be configured
+and tested during Phase 7.

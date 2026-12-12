@@ -148,5 +148,6 @@ including:
 
 <br>
 
-Project Disclaimer:** This project was completed by **Najib REZAI** for educational, practical demonstration and professional portfolio purposes within an authorised, simulated enterprise cybersecurity environment using real Microsoft cloud technologies.
-The project demonstrates practical knowledge of identity security, access management, security governance and enterprise cybersecurity controls. No production systems or confidential organisational data were used.
+#### Project Disclaimer:** This project was completed by **Najib REZAI** for educational, practical demonstration and professional portfolio purposes within an authorised, simulated enterprise cybersecurity environment using real Microsoft cloud technologies.
+
+#### The project demonstrates practical knowledge of identity security, access management, security governance and enterprise cybersecurity controls. No production systems or confidential organisational data were used.

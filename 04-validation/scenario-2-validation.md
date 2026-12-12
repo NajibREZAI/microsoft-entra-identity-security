@@ -583,3 +583,45 @@ Security assessment: NO RECORDING YET FOUND YET
 ![Group Membership Audit](../screenshots-sanitised/s2-11e-group-membership-audit.png)
 
 ![SharePoint Audit](../screenshots-sanitised/s2-11f-sharepoint-purview-audit.png)
+
+
+
+---
+
+## Phase 12 — Final Security Validation
+
+| Security Control | Expected Result | Actual Result |
+|---|---|---|
+| Standard user administrative access | Denied | DONE |
+| PIM role eligibility | Configured | Pending |
+| Permanent administrative privileges | None for Sarah | DONE |
+| PIM activation | Successful | DONE |
+| MFA and justification | Required | DONE |
+| Approval workflow | As configured | DONE |
+| Maximum activation duration | 2 hours | DONE |
+| SharePoint access during activation | Allowed | DONE |
+| Access after deactivation | Denied | DONE |
+| Automatic privilege expiry | Access removed | DONE |
+| Unrelated privileged actions | Denied | DONE |
+| Project Phoenix privacy | Private | DONE |
+| External sharing | Disabled | DONE |
+| Owners permissions | Full Control | DONE |
+| Members permissions | Edit | DONE |
+| Visitors permissions | Read | DONE |
+| Confidential executive access | Allowed | DONE |
+| Ordinary member confidential access | Denied | DONE |
+| OneDrive recovery | Controlled recovery | Skipped |
+| Administrative Conditional Access | MFA requirement | DONE |
+| Emergency access protection | Verified | DONE |
+| Security audit evidence | Available | DONE |
+
+
+### Final Security Assessment
+
+This lab demonstrates and highlights the design and practical
+implementation of controlled privileged access,
+group-based resource authorisation and layered
+identity security controls.
+
+Verified outcomes are supported by the evidence
+recorded throughout this document.

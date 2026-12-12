@@ -11,8 +11,8 @@ for controlled privileged access implementation.
 
 | Product | Total | Assigned | Available |
 |---|---:|---:|---:|
-| Microsoft 365 E5 | 18 | 18 | 0 |
-| Microsoft Teams Enterprise | 18 | 18 | 0 |
+| Microsoft 365 E5 | 20 | 18 | 2 |
+| Microsoft Teams Enterprise | 20 | 18 | 2 |
 
 ### Identified Challenge
 

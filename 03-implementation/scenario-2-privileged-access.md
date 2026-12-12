@@ -943,5 +943,49 @@ Configuration and security validation in progress.
 ![Report Only](../screenshots-sanitised/s2-10h-ca-report-only-policy-created.png)
 
 
+---
+
+## Phase 11 — Security Audit and Log Investigation
+
+### Objective
+
+Investigate identity, authentication, privileged
+access and SharePoint security activities.
+
+### Audit Sources
+
+| Source | Investigation |
+|---|---|
+| PIM Resource Audit | Role activation and deactivation |
+| Entra Sign-in Logs | Authentication and MFA |
+| Conditional Access | Policy evaluation |
+| Entra Audit Logs | Group membership changes |
+| Microsoft Purview | SharePoint file and sharing activities |
+
+### Investigation Methodology
+
+1. Identify the initiating identity.
+2. Determine the activity performed.
+3. Identify the affected resource.
+4. Review the timestamp and result.
+5. Assess the business justification.
+6. Identify unexpected access or privilege changes.
+7. Verify privileged access removal.
+
+### Security Skills Demonstrated
+
+- Security log analysis
+- Identity security monitoring
+- Privileged access investigation
+- Authentication analysis
+- Privilege escalation investigation
+- Administrative activity reconstruction
+- Security auditing and governance
+
+### Implementation Status
+
+Refer to the validation document for observed
+audit results and investigation findings.
+
 
 

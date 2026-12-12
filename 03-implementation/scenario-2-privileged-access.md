@@ -827,5 +827,121 @@ validation file.
 
 ![Sessions Revoked](../screenshots-sanitised/s2-09d-former-employee-sessions-revoked.png)
 
+---
+
+## Phase 10 — Administrative Conditional Access
+
+### Business Scenario
+
+Contoso Professional Services requires stronger
+authentication controls for identities eligible
+for privileged administrative access.
+
+Sarah Fernando requires controlled authentication
+when accessing Microsoft cloud resources and
+performing authorised administrative activities.
+
+### Security Objectives
+
+- Strengthen privileged identity authentication.
+- Require multifactor authentication.
+- Reduce credential compromise exposure.
+- Implement controlled Conditional Access deployment.
+- Protect emergency administrative access.
+- Validate policy scope and authentication outcomes.
+
+### Conditional Access Configuration
+
+| Parameter | Target Configuration |
+|---|---|
+| Policy name | CA-Admin-Strong-Authentication |
+| Included group | SG-PIM-SharePoint-Admins |
+| Exclusions | Verified emergency access accounts |
+| Target resources | All resources |
+| Authentication strength | Multifactor authentication |
+| Additional conditions | None |
+| Device compliance | Not configured |
+| Initial deployment mode | Report-only |
+| Enforcement status | Pending validation |
+
+### Implementation Procedure
+
+1. Verify licensing and authentication prerequisites.
+2. Review existing Conditional Access policies.
+3. Create the administrative authentication policy.
+4. Configure privileged security group targeting.
+5. Configure emergency access exclusions.
+6. Select protected cloud resources.
+7. Configure MFA authentication strength.
+8. Deploy the policy in Report-only mode.
+9. Perform What If policy simulations.
+10. Generate interactive authentication events.
+11. Investigate Conditional Access sign-in logs.
+12. Enforce the policy if safety requirements are met.
+13. Validate authentication and access outcomes.
+14. Deactivate temporary administrative privileges.
+
+### Security Rationale
+
+Conditional Access evaluates authentication and
+resource access requirements according to
+configured identity and contextual conditions.
+
+Combining Conditional Access with Privileged
+Identity Management provides layered privileged
+identity protection.
+
+Group-based pilot deployment reduces the risk
+of unintended tenant-wide access restrictions.
+
+### Security Controls Demonstrated
+
+- Microsoft Entra Conditional Access
+- Multifactor authentication
+- Authentication strength
+- Privileged Identity Management
+- Zero Trust identity security
+- Controlled security policy deployment
+- Authentication log investigation
+- Emergency access governance
+
+### Control Limitations
+
+Standard MFA does not provide the same protection
+as phishing-resistant authentication.
+
+Report-only results demonstrate policy evaluation,
+not enforcement.
+
+The policy targets the privileged security group,
+including members who have not activated PIM.
+
+### Implementation Status
+
+Configuration and security validation in progress.
+
+### Implementation Evidence
+
+#### Administrative Group Targeting
+
+![Group Targeting](../screenshots-sanitised/s2-10c-ca-administrative-group-scope.png)
+
+#### Protected Resources
+
+![Target Resources](../screenshots-sanitised/s2-10e-ca-target-resources.png)
+
+#### Authentication Strength
+
+![Authentication Strength](../screenshots-sanitised/s2-10f-ca-authentication-strength.png)
+
+#### Conditional Access Configuration
+
+![Policy Configuration](../screenshots-sanitised/s2-10g-ca-complete-policy-configuration.png)
+
+#### Report-Only Deployment
+
+![Report Only](../screenshots-sanitised/s2-10h-ca-report-only-policy-created.png)
+
+
 
 

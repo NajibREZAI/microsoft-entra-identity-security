@@ -541,3 +541,29 @@ Implementation and validation in progress.
 
 Effective group-based access will be configured
 and tested during Phase 7.
+
+### Implementation Evidence
+
+#### Project Owner Identity
+
+![Project Owner](../screenshots-sanitised/s2-06a-phoenix-project-owner.png)
+
+#### Temporary Administrative Access
+
+![PIM Activation](../screenshots-sanitised/s2-06b-pim-activation-phoenix.png)
+
+#### SharePoint Site Configuration
+
+![Site Configuration](../screenshots-sanitised/s2-06c-phoenix-site-configuration.png)
+
+#### Project Phoenix Provisioning
+
+![Active Site](../screenshots-sanitised/s2-06d-phoenix-active-site.png)
+
+#### External Sharing Restrictions
+
+![Sharing Configuration](../screenshots-sanitised/s2-06e-phoenix-external-sharing-config.png)
+
+#### Project Phoenix Homepage
+
+![Site Homepage](../screenshots-sanitised/s2-06h-phoenix-site-homepage.png)

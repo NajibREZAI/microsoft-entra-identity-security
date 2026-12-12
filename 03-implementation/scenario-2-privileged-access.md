@@ -808,3 +808,38 @@ validation file.
 
 ![Test Document](../screenshots-sanitised/s2-08h-confidential-test-document.png)
 
+
+### Implementation Evidence
+
+#### Former Employee Identity
+
+![Former Employee](../screenshots-sanitised/s2-09a-former-employee-identity.png)
+
+#### Original OneDrive Documents
+
+![Original Documents](../screenshots-sanitised/s2-09b-former-employee-onedrive-files.png)
+
+#### Employee Offboarding
+
+![Sign-in Blocked](../screenshots-sanitised/s2-09c-former-employee-signin-blocked.png)
+
+#### Session Revocation
+
+![Sessions Revoked](../screenshots-sanitised/s2-09d-former-employee-sessions-revoked.png)
+
+#### Privileged Role Activation
+
+![PIM Activation](../screenshots-sanitised/s2-09f-pim-activation-onedrive-recovery.png)
+
+#### Temporary OneDrive Permission
+
+![Access Granted](../screenshots-sanitised/s2-09i-onedrive-temporary-access-granted.png)
+
+#### Business Document Recovery
+
+![Recovered Document](../screenshots-sanitised/s2-09l-recovered-business-document.png)
+
+#### Temporary Permission Removal
+
+![Access Removed](../screenshots-sanitised/s2-09m-onedrive-temporary-access-removed.png)
+

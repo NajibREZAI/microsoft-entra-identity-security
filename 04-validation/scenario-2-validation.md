@@ -381,3 +381,54 @@ implemented and validated during Phase 8.
 #### Effective Permission Verification
 
 ![Effective Permissions](../screenshots-sanitised/s2-07p-phoenix-effective-permissions.png)
+
+
+---
+
+## Phase 8 — Confidential Resource Access Validation
+
+### Objective
+
+Verify that unique SharePoint library permissions
+protect confidential executive documents without
+disrupting authorised project collaboration.
+
+### Validation Matrix
+
+| Security Test | Expected Result | Actual Result |
+|---|---|---|
+| Executive security group | Created | Pending |
+| Executive membership | Verified | Pending |
+| Confidential library | Created | Pending |
+| Permission inheritance | Disabled | Pending |
+| Owners permission | Full Control | Pending |
+| Executive permission | Read | Pending |
+| Executive document access | Allowed | Pending |
+| Executive document editing | Denied | Pending |
+| Member general document access | Allowed | Pending |
+| Member confidential library access | Denied | Pending |
+| Member direct confidential file access | Denied | Pending |
+| Visitor general document access | Allowed | Pending |
+| Visitor confidential access | Denied | Pending |
+| Unauthorised employee access | Denied | Pending |
+| Effective permission review | Correct | Pending |
+
+### Security Conclusion
+
+The intended security configuration separates
+ordinary project collaboration from restricted
+executive information.
+
+Successful implementation must be demonstrated
+through both authorised access and unauthorised
+access denial.
+
+### Control Limitations
+
+SharePoint permissions are cumulative.
+
+Additional permissions, sharing links and
+administrative access may affect effective access.
+
+Read permissions do not independently prevent
+downloads or information redistribution.

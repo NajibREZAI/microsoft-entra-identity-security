@@ -150,3 +150,75 @@ and visitors remain restricted.
 - Defence in depth
 - Group-based authorisation
 - Separation of sensitive resources
+
+---
+
+## Phase 10 — Administrative Authentication Architecture
+
+### Design Objective
+
+Combine temporary administrative privileges with
+conditional authentication requirements.
+
+### Identity Security Architecture
+
+```mermaid
+flowchart TD
+    A[Sarah Fernando] --> B[Privileged Security Group]
+    B --> C[Conditional Access Policy]
+    B --> D[PIM Eligible SharePoint Administrator]
+
+    D --> E[Temporary Active Role]
+
+    C --> F{MFA Requirement Satisfied?}
+    F -->|Yes| G[Authentication Requirement Met]
+    F -->|No| H[Challenge or Access Denial]
+
+    E --> I[Administrative Authorisation]
+    G --> J[Protected Resource Access]
+    I --> J
+
+    K[Emergency Access Accounts] -. Excluded .-> C
+```
+
+### Design Principles
+
+- Verify explicitly
+- Use least privilege
+- Assume breach
+- Require strong authentication
+- Limit standing administrative privileges
+- Validate policy impact before enforcement
+
+### Deployment Approach
+
+The Conditional Access policy initially targets
+the privileged SharePoint security group.
+
+Report-only deployment allows authentication
+outcomes to be evaluated before enforcement.
+
+Emergency administrative access must be
+established before enabling restrictive policies.
+
+### Validation Evidence
+
+#### Administrative Policy Simulation
+
+![Sarah What If](../screenshots-sanitised/s2-10i-ca-whatif-sarah-policy-applies.png)
+
+#### Standard Employee Policy Simulation
+
+![Standard User What If](../screenshots-sanitised/s2-10j-ca-whatif-standard-user-excluded.png)
+
+#### Authentication Evidence
+
+![Authentication Details](../screenshots-sanitised/s2-10o-ca-mfa-authentication-details.png)
+
+#### Conditional Access Evaluation
+
+![Report Only Evaluation](../screenshots-sanitised/s2-10p-ca-report-only-evaluation.png)
+
+#### Standard Employee Evaluation
+
+![Standard User Evaluation](../screenshots-sanitised/s2-10q-ca-standard-user-policy-evaluation.png)

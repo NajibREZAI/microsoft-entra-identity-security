@@ -15,9 +15,8 @@ Detailed implementation procedures, validation
 activities and supporting evidence are documented
 in the technical implementation section.
 
->  [View Technical Implementation and Validation Evidence](../03-implementation/implementation.md)
+## [View Technical Implementation and Validation Evidence](../03-implementation/implementation.md)
 
----
 
 ## 2. Security Validation Objectives
 
@@ -145,10 +144,9 @@ including:
 - Administrative Conditional Access.
 - Security audit investigation.
 
-> 🚀 [Explore Scenario 2 — Advanced Security Validation](scenario-2-validation.md)
+## [Explore Scenario 2 — Advanced Security Validation](scenario-2-validation.md)
 
 <br>
 
-> Project Disclaimer:** This project was completed by **NajibREZAI** for educational, practical demonstration and professional portfolio purposes within an authorised, simulated enterprise cybersecurity environment using real Microsoft cloud technologies.
->
-> The project demonstrates practical knowledge of identity security, access management, security governance and enterprise cybersecurity controls. No production systems or confidential organisational data were used.
+## Project Disclaimer:** This project was completed by **Najib REZAI** for educational, practical demonstration and professional portfolio purposes within an authorised, simulated enterprise cybersecurity environment using real Microsoft cloud technologies.
+## The project demonstrates practical knowledge of identity security, access management, security governance and enterprise cybersecurity controls. No production systems or confidential organisational data were used.

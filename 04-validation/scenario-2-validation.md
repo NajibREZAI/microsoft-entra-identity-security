@@ -432,3 +432,34 @@ administrative access may affect effective access.
 
 Read permissions do not independently prevent
 downloads or information redistribution.
+
+
+### Validation Evidence
+
+#### Executive Access Permitted
+
+![Executive Access](../screenshots-sanitised/s2-08i-executive-confidential-access-allowed.png)
+
+#### Executive Editing Restricted
+
+![Executive Edit Denied](../screenshots-sanitised/s2-08j-executive-edit-denied.png)
+
+#### General Member Access Preserved
+
+![General Access](../screenshots-sanitised/s2-08k-member-general-access-allowed.png)
+
+#### Confidential Member Access Denied
+
+![Member Denied](../screenshots-sanitised/s2-08l-member-confidential-access-denied.png)
+
+#### Visitor Access Denied
+
+![Visitor Denied](../screenshots-sanitised/s2-08m-visitor-confidential-access-denied.png)
+
+#### Unauthorised Access Denied
+
+![Unauthorised Access](../screenshots-sanitised/s2-08n-unauthorised-confidential-access-denied.png)
+
+#### Effective Permissions
+
+![Effective Permissions](../screenshots-sanitised/s2-08o-library-effective-permissions.png)

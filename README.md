@@ -1,6 +1,6 @@
 # Microsoft Entra ID | Identity & Access Security
 
-### Scenario-Based Cybersecurity Implementation Project
+### Scenario-Based Cybersecurity Implementation Project --- PLEASE ALSO CHECK SCENARIO 2
 
 **Project:** New Employee Onboarding & Identity Security  
 **Platform:** Microsoft Entra ID | Microsoft 365 | Microsoft Defender  
@@ -278,3 +278,118 @@ Public documentation will exclude credentials, tenant identifiers, tokens, recov
 
 **Project Type:** Hands-on Identity Security Implementation  
 **Author:** Najib REZAI
+
+# END OF SCENARIO 2
+
+
+---
+
+# Scenario 2 — Privileged Identity and Access Security
+
+## Executive Summary
+
+An enterprise-style cybersecurity lab designed
+to demonstrate privileged identity management,
+least-privilege access, secure collaboration
+and administrative authentication controls
+using Microsoft Entra ID and Microsoft 365.
+
+## Business Scenario
+
+Sarah Fernando, a Senior IT Support Engineer
+at Contoso Professional Services, requires
+occasional SharePoint administrative access
+without maintaining permanent privileges.
+
+The solution combines Just-in-Time privilege
+elevation, group-based resource permissions,
+confidential document protection and
+Conditional Access.
+
+## Technologies
+
+- Microsoft Entra ID
+- Microsoft Entra Privileged Identity Management
+- Microsoft 365 E5
+- Conditional Access
+- Multifactor Authentication
+- SharePoint Online
+- Microsoft Purview Audit
+
+## Security Architecture
+
+```mermaid
+flowchart TD
+    A[Standard User Identity] --> B[Entra Security Groups]
+    B --> C[PIM Eligible Role]
+    B --> D[Conditional Access]
+    C --> E[MFA and Justification]
+    E --> F[Temporary SharePoint Administrator]
+    D --> G[Authentication Controls]
+    F --> H[Project Phoenix]
+    G --> H
+    H --> I[Group-Based Permissions]
+    H --> J[Restricted Executive Library]
+    F --> K[Privilege Deactivation]
+    K --> L[Security Audit Evidence]
+```
+
+## Security Controls
+
+| Security Control | Implementation Scope |
+|---|---|
+| Identity provisioning | Standard employee identity |
+| PIM | Temporary privileged elevation |
+| RBAC | Group-based access management |
+| MFA | Administrative authentication |
+| SharePoint security | Private collaboration |
+| Resource authorisation | Owners, Members and Visitors |
+| Confidential data protection | Unique library permissions |
+| Conditional Access | Administrative authentication policy |
+| Security monitoring | Identity and resource audit analysis |
+| OneDrive recovery | Deferred |
+
+## Project Documentation
+
+| Section | Documentation |
+|---|---|
+| Requirements | [Business Requirements](01-requirements/scenario-2-requirements.md) |
+| Architecture | [Identity Design](02-identity-design/scenario-2-identity-design.md) |
+| Implementation | [Technical Implementation](03-implementation/scenario-2-privileged-access.md) |
+| Validation | [Security Validation](04-validation/scenario-2-validation.md) |
+| Governance | [Identity Governance](05-governance/scenario-2-governance.md) |
+| Lessons Learned | [Lessons Learned](06-lessons-learned/scenario-2-lessons-learned.md) |
+| Evidence | [Sanitised Screenshots](screenshots-sanitised/) |
+
+## Skills Demonstrated
+
+Identity and Access Management (IAM),
+Privileged Access Management (PAM),
+Privileged Identity Management (PIM),
+Role-Based Access Control (RBAC),
+Just-in-Time Access (JIT), Conditional Access,
+Zero Trust, least privilege, security auditing
+and effective-access validation.
+
+## Security Outcomes
+
+The project demonstrates an enterprise-style
+approach to reducing standing privileges,
+restricting sensitive resources and improving
+identity security visibility.
+
+Actual implementation and testing outcomes
+are recorded in the validation documentation.
+
+## Disclaimer
+
+This project was conducted in an authorised
+cybersecurity learning environment using
+fictional identities and simulated business data.
+
+IMPORTANT THERE IS No production environment access is claimed.
+
+**Project Type:** Hands-on Identity Security Implementation  
+**Author:** Najib REZAI
+
+# END OF SCENARIO 2

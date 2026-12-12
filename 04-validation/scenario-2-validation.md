@@ -308,3 +308,85 @@ These controls will be tested in subsequent phases.
 #### Privileged Access Removal
 
 ![PIM Deactivation](../screenshots-sanitised/s2-06i-pim-deactivated-after-provisioning.png)
+
+
+---
+
+## Phase 7 — SharePoint Effective Access Validation
+
+### Objective
+
+Verify that Project Phoenix users receive
+appropriate permissions according to their
+Microsoft Entra security group membership.
+
+### Validation Matrix
+
+| Security Test | Expected | Actual |
+|---|---|---|
+| Owners group membership | Verified | DONE |
+| Members group membership | Verified | DONE |
+| Visitors group membership | Verified | DONE |
+| Owners permission mapping | Full Control | DONE |
+| Members permission mapping | Edit | DONE |
+| Visitors permission mapping | Read | DONE |
+| Owner site management | Allowed | DONE |
+| Member document editing | Allowed | DONE |
+| Member permission management | Denied | DONE |
+| Visitor document reading | Allowed | DONE |
+| Visitor document editing | Denied | DONE |
+| Visitor document upload | Denied | DONE |
+| Unauthorised site access | Denied | DONE |
+| Unauthorised document access | Denied | DONE |
+| Effective permission review | Correct | DONE |
+
+### Security Conclusion
+
+The intended design separates site administration,
+document collaboration and read-only access.
+
+The security outcome must be confirmed using
+actual positive and negative access tests.
+
+### Control Limitations
+
+SharePoint permissions are cumulative.
+
+Additional group membership, direct permissions
+and sharing links may provide broader access.
+
+Read-only access does not independently prevent
+document downloads or unauthorised redistribution.
+
+Confidential library permissions will be
+implemented and validated during Phase 8.
+
+### Validation Evidence
+
+#### Owner Access
+
+![Owner Access](../screenshots-sanitised/s2-07j-phoenix-owner-access-verified.png)
+
+#### Member Editing Permitted
+
+![Member Edit](../screenshots-sanitised/s2-07k-phoenix-member-edit-allowed.png)
+
+#### Member Administrative Access Restricted
+
+![Member Admin Denied](../screenshots-sanitised/s2-07l-phoenix-member-admin-denied.png)
+
+#### Visitor Read Access
+
+![Visitor Read](../screenshots-sanitised/s2-07m-phoenix-visitor-read-allowed.png)
+
+#### Visitor Editing Restricted
+
+![Visitor Edit Denied](../screenshots-sanitised/s2-07n-phoenix-visitor-edit-denied.png)
+
+#### Unauthorised Access Denied
+
+![Unauthorised Access](../screenshots-sanitised/s2-07o-phoenix-unauthorised-access-denied.png)
+
+#### Effective Permission Verification
+
+![Effective Permissions](../screenshots-sanitised/s2-07p-phoenix-effective-permissions.png)

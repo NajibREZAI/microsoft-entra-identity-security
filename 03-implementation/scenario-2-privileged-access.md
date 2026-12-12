@@ -827,19 +827,5 @@ validation file.
 
 ![Sessions Revoked](../screenshots-sanitised/s2-09d-former-employee-sessions-revoked.png)
 
-#### Privileged Role Activation
 
-![PIM Activation](../screenshots-sanitised/s2-09f-pim-activation-onedrive-recovery.png)
-
-#### Temporary OneDrive Permission
-
-![Access Granted](../screenshots-sanitised/s2-09i-onedrive-temporary-access-granted.png)
-
-#### Business Document Recovery
-
-![Recovered Document](../screenshots-sanitised/s2-09l-recovered-business-document.png)
-
-#### Temporary Permission Removal
-
-![Access Removed](../screenshots-sanitised/s2-09m-onedrive-temporary-access-removed.png)
 

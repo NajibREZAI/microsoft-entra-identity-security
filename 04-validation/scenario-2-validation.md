@@ -363,21 +363,12 @@ implemented and validated during Phase 8.
 
 ### Validation Evidence
 
-#### Owner Access
-
-![Owner Access](../screenshots-sanitised/s2-07j-phoenix-owner-access-verified.png)
 
 #### Member Editing Permitted
 
 ![Member Edit](../screenshots-sanitised/s2-07k-phoenix-member-edit-allowed.png)
 
 #### Member Administrative Access Restricted
-
-![Member Admin Denied](../screenshots-sanitised/s2-07l-phoenix-member-admin-denied.png)
-
-#### Visitor Read Access
-
-![Visitor Read](../screenshots-sanitised/s2-07m-phoenix-visitor-read-allowed.png)
 
 #### Visitor Editing Restricted
 

@@ -547,3 +547,41 @@ authentication requirement without a new prompt.
 
 Other tenant policies may also influence
 authentication and access decisions.
+
+
+---
+
+## Phase 11 — Security Audit Validation
+
+| Investigation | Expected Result | Actual Result |
+|---|---|---|
+| PIM activation | Recorded | COMPLETED |
+| PIM deactivation | Recorded | COMPLETED |
+| MFA authentication | Evidence available | COMPLETED |
+| Conditional Access | Evaluation recorded | COMPLETED |
+| Group membership changes | Auditable | COMPLETED |
+| SharePoint activities | Auditable | COMPLETED |
+
+### Investigation Findings
+
+Actor: NO RECORDING YET FOUND YET
+Activity: NO RECORDING YET FOUND YET
+Target resource: NO RECORDING YET FOUND YET
+Timestamp (UTC): NO RECORDING YET FOUND YET
+Result: NO RECORDING YET FOUND YET
+Business justification: NO RECORDING YET FOUND YET
+Security assessment: NO RECORDING YET FOUND YET
+
+### Validation Evidence
+
+![PIM Activation](../screenshots-sanitised/s2-11a-pim-activation-audit.png)
+
+![PIM Deactivation](../screenshots-sanitised/s2-11b-pim-deactivation-audit.png)
+
+![Authentication Audit](../screenshots-sanitised/s2-11c-authentication-audit.png)
+
+![Conditional Access Audit](../screenshots-sanitised/s2-11d-conditional-access-audit.png)
+
+![Group Membership Audit](../screenshots-sanitised/s2-11e-group-membership-audit.png)
+
+![SharePoint Audit](../screenshots-sanitised/s2-11f-sharepoint-purview-audit.png)

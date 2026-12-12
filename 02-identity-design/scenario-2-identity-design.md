@@ -103,3 +103,50 @@ administrative roles or SharePoint permissions.
 
 Effective access will be configured and tested
 during subsequent implementation phases.
+
+
+---
+
+## Phase 8 — Confidential Resource Access Architecture
+
+### Design Objective
+
+Separate ordinary project collaboration from
+restricted executive document access.
+
+### Access Architecture
+
+```mermaid
+flowchart TD
+    A[Microsoft Entra ID] --> B[Project Owners]
+    A --> C[Project Members]
+    A --> D[Project Visitors]
+    A --> E[Executive Security Group]
+
+    B -->|Full Control| F[General Documents]
+    C -->|Edit| F
+    D -->|Read| F
+
+    B -->|Full Control| G[Confidential Library]
+    E -->|Read| G
+
+    C -. Access Denied .-> G
+    D -. Access Denied .-> G
+```
+
+### Authorisation Model
+
+The confidential document library uses unique
+permissions rather than inherited site permissions.
+
+Approved executives and project owners receive
+appropriate access, while ordinary project members
+and visitors remain restricted.
+
+### Design Principles
+
+- Least privilege
+- Need-to-know access
+- Defence in depth
+- Group-based authorisation
+- Separation of sensitive resources
